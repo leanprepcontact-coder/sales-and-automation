@@ -111,7 +111,7 @@ def shoot_subject(subject: str, out_png: Path) -> None:
         pg.goto(SITE + "/", wait_until="networkidle")
         pg.click("#tabs >> text=Subject tests")
         pg.wait_for_timeout(800)
-        pg.add_style_tag(content=".locked{display:none!important}")
+        pg.add_style_tag(content=".locked{display:none!important} #nl-badge-frame,iframe[id^=nl-badge]{display:none!important}")
         pg.wait_for_timeout(300)
         blocks = pg.locator(".subj")
         target = None
