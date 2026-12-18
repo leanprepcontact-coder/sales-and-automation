@@ -1,0 +1,7 @@
+[build]
+  publish = "public"
+  command = "echo no build"
+
+[functions]
+  node_bundler = "esbuild"
+  external_node_modules = ["@resvg/resvg-js"]
